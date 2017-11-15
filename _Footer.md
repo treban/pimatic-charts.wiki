@@ -1,1 +1,0 @@
-pimatic-charts is written by Kosta (treban)
