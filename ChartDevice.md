@@ -3,12 +3,11 @@
 ![chart image](https://raw.githubusercontent.com/treban/pimatic-charts/master/doc/chart.png)
 
 
-| Option       |  Description  |          Default|
-|--------------|---------------|----------------:|
-| subtitle  
-  string       |  left-aligned |           $1600 |
-| col 2 is     |    centered   |             $12 |
-| col 3 is     | right-aligned |              $1 |
+| Option       |       typ     |  Description    |          Default     |
+|--------------|-|---------------|----------------:|
+| subtitle     |string|  left-aligned |           $1600 |
+| col 2 is     | |     centered   |             $12 |
+| col 3 is     | | right-aligned |              $1 |
 
 	
 
