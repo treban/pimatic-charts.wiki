@@ -1,4 +1,4 @@
-### <h2>Plugin Config Options</h2>
+### Plugin Config Options
 
 <table class="table config-table undefined">
 <tr><th>Option</th><th>Description</th><th>Default</th></tr>
